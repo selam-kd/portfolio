@@ -10,14 +10,14 @@ export interface IProject {
 
 export const projects: IProject[] = [
   {
-    name: "ResolveAI",
+    name: "ZuriaAI",
     description:
       "An AI ticket-resolution platform with an agent workflow and operations dashboard that triages and resolves support tickets.",
     tags: ["Agent Workflow", "AI Assistant", "Customer Agent"],
     role: "",
     year: "2025",
     href: "",
-    image: "/screengrabs/resolveai.png",
+    image: "/screengrabs/zuria-ai.png",
   },
   {
     name: "Baandy",
@@ -36,6 +36,6 @@ export const projects: IProject[] = [
     role: "",
     year: "2026",
     href: "",
-    image: "/screens/extension.png",
+    image: "/screengrabs/logger-extension.png",
   },
 ];
