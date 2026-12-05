@@ -7,7 +7,7 @@ export default function Home() {
       <Hero />
       <Projects />
       <footer className="mt-24 border-t border-white/10 pt-8 text-sm text-haze">
-        <p>© {new Date().getFullYear()} Selam Ararsa. Built with Next.js &amp; Tailwind.</p>
+
       </footer>
     </main>
   );
